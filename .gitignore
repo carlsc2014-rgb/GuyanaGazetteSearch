@@ -41,3 +41,9 @@ app-example
 # generated native folders
 /ios
 /android
+.env
+scripts/ggmc-extracted.txt
+scripts/ggmc-test.pdf
+scripts/import-ggmc-before-2month-scan.mjs
+scripts/import-ggmc-working-aug30.mjs
+scripts/import-ggmc-working-backup.mjs
