@@ -1,3 +1,4 @@
+import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import {
   ActivityIndicator,
@@ -161,7 +162,10 @@ export default function HomeScreen() {
         />
 
         <View style={styles.watchRow}>
-          <TouchableOpacity style={styles.watchCard} activeOpacity={0.8}>
+          <TouchableOpacity
+  style={styles.watchCard}
+  onPress={() => router.push('/add-watch')}
+>
             <Text style={styles.watchIcon}>🏠</Text>
             <Text style={styles.watchTitle}>Property Watch</Text>
             <Text style={styles.watchDescription}>
